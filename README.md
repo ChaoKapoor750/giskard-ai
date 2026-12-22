@@ -62,3 +62,4 @@ Define your sensitive attributes and slice definitions before the first scan, no
 Giskard AI is a product of Giskard. Windows 10 and 11 are trademarks of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by either company.
 
 <!-- m:b3685c914e -->
+
